@@ -1,2 +1,21 @@
-# python-dsa
-My journey to mastering Data Structures and Algorithms in Python for coding interviews and software engineering.
+# Python DSA 🚀
+
+Welcome to my Data Structures and Algorithms repository.
+
+## Goals
+- Learn DSA from basics to advanced.
+- Solve coding interview problems.
+- Improve problem-solving skills.
+- Prepare for software engineering interviews.
+
+## Language
+- Python
+
+## Platforms
+- LeetCode
+- GeeksforGeeks
+- HackerRank
+
+## Repository Structure
+
+Coming soon...
